@@ -1,0 +1,14 @@
+# Secrets - never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.keystore
+debug.keystore
+local.properties
+credentials*.json
+service-account*.json
+id_rsa*
+id_ed25519*
