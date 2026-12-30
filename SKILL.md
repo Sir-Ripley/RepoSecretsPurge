@@ -102,3 +102,10 @@ repo was public.
   copies. Purge those too.
 - A scanner-clean HEAD with a dirty history is the normal case, not proof
   of safety.
+
+## Platform compatibility
+
+macOS, Windows, and Linux. The bundled script is Python 3 standard
+library only - no pip installs. On Windows use `python` or `py -3`
+instead of `python3`, and quote paths with spaces. Git for Windows
+provides the `git` command the scanner needs.

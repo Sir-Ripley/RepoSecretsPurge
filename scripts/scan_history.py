@@ -24,7 +24,7 @@ SECRET_FILES = re.compile(r"(^|/)(\.env(\..*)?|.*\.pem|.*\.key|id_rsa.*|credenti
 SAFE_SUFFIX = (".example", ".sample", ".template", ".md")
 
 def git(repo, *args):
-    return subprocess.run(["git", "-C", str(repo), *args], capture_output=True, text=True)
+    return subprocess.run(["git", "-C", str(repo), *args], capture_output=True, text=True, errors="replace")
 
 def redact(v):
     return v[:4] + "***(" + str(len(v)) + " chars)"
