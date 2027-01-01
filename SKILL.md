@@ -133,3 +133,7 @@ Only scan and rewrite repositories you own or are authorized to administer.
   package works on your machine, then follow the workflow top to bottom.
   Scripts print plain-language results and use exit codes (0 = ok) so
   agents can branch on them.
+
+## Best practices
+
+Revoke at the provider before rewriting history; rotate anything that ever touched the repo; force-push only with team coordination; add pre-commit secret scanning after cleanup.
